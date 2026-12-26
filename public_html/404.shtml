@@ -1,85 +1,44 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>File Not Found</title>
-<meta http-equiv="content-type" content="text/html; charset=utf-8" >
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style type="text/css">
-body {
-  background-color: #eee;
-}
-
-body, h1, p {
-  font-family: "Helvetica Neue", "Segoe UI", Segoe, Helvetica, Arial, "Lucida Grande", sans-serif;
-  font-weight: normal;
-  margin: 0;
-  padding: 0;
-  text-align: center;
-}
-
-.container {
-  margin-left:  auto;
-  margin-right:  auto;
-  margin-top: 177px;
-  max-width: 1170px;
-  padding-right: 15px;
-  padding-left: 15px;
-}
-
-.row:before, .row:after {
-  display: table;
-  content: " ";
-}
-
-.col-md-6 {
-  width: 50%;
-}
-
-.col-md-push-3 {
-  margin-left: 25%;
-}
-
-h1 {
-  font-size: 48px;
-  font-weight: 300;
-  margin: 0 0 20px 0;
-}
-
-.lead {
-  font-size: 21px;
-  font-weight: 200;
-  margin-bottom: 20px;
-}
-
-p {
-  margin: 0 0 10px;
-}
-
-a {
-  color: #3282e6;
-  text-decoration: none;
-}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — Shane Scott</title>
+  <meta name="description" content="404 Page Not Found on scottsha.com." />
+  <link rel="canonical" href="https://scottsha.com/404.shtml" />
+  <meta property="og:title" content="Page Not Found — Shane Scott" />
+  <meta property="og:description" content="404 Page Not Found on scottsha.com." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://scottsha.com/404.shtml" />
+  <link rel="icon" href="/tenta.ico" />
+  <link rel="stylesheet" href="/css/site.css" />
 </head>
-
-<body>
-<div class="container text-center" id="error">
-  <svg height="100" width="100">
-    <polygon points="50,25 17,80 82,80" stroke-linejoin="round" style="fill:none;stroke:#ff8a00;stroke-width:8" />
-    <text x="42" y="74" fill="#ff8a00" font-family="sans-serif" font-weight="900" font-size="42px">!</text>
-  </svg>
- <div class="row">
-    <div class="col-md-12">
-      <div class="main-icon text-warning"><span class="uxicon uxicon-alert"></span></div>
-        <h1>File not found (404 error)</h1>
+<body class="site-body">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="site-brand" href="/index.html">Shane Scott</a>
+      <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu">
+        Menu
+      </button>
+      <ul class="site-nav-links" id="site-nav-menu">
+          <li><a href="/sscott_cv.pdf">CV</a></li>
+          <li><a href="https://gothamcitymusic.org/">GCMC</a></li>
+          <li><a href="/researchings.html">Papers</a></li>
+          <li><a href="/posters.html">Posters</a></li>
+          <li><a href="/teachings.html">Teaching</a></li>
+          <li><a href="/mathings.html">Math!</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="site-main">
+    <div class="info-card" style="text-align: center;">
+      <h1 class="page-title">Page Not Found (404)</h1>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+        The page or file you requested could not be found.
+      </p>
+      <a class="btn" href="/index.html">Back to Home</a>
     </div>
-  </div>
-  <div class="row">
-    <div class="col-md-6 col-md-push-3">
-      <p class="lead">If you think what you're looking for should be here, please contact the site owner.</p>
-    </div>
-  </div>
-</div>
-
+  </main>
+  <script src="/js/nav.js" defer></script>
 </body>
 </html>

@@ -1,81 +1,53 @@
-<!doctype html>
-<html class="no-js" lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shane Scott</title>
-    <link rel="stylesheet" href="css/foundation.css" />
-    <script src="js/vendor/modernizr.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Shane Scott</title>
+  <meta name="description" content="About Shane Scott and links to CV, GitHub, and LinkedIn." />
+  <link rel="canonical" href="https://scottsha.com/about.html" />
+  <meta property="og:title" content="About — Shane Scott" />
+  <meta property="og:description" content="About Shane Scott and links to CV, GitHub, and LinkedIn." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://scottsha.com/about.html" />
+  <link rel="icon" href="tenta.ico" />
+  <link rel="stylesheet" href="css/site.css" />
 </head>
-<body>
-<div id="nav-placeholder">
-</div>
-    <script>
-        $.get("navigation_bar.html", function(data){
-            $("#nav-placeholder").replaceWith(data);
-        });
-    </script>
-
-    <p>
-    <div class="row">
-      <div class="small-3 columns">
-        <img src="face.jpg"  width="118" height="120">
-      </div>
-      <div class="small-9 columns">
-	<center><h3>Shane Scott</h3></center>
-    	<center><h5> <a href="http://www.math.gatech.edu">Mathematics</a> doctorate from   <a href="http://www.gatech.edu"> Georgia Institute of Technology</a></h5></center>
+<body class="site-body">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="site-brand" href="index.html">Shane Scott</a>
+      <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu">
+        Menu
+      </button>
+      <ul class="site-nav-links" id="site-nav-menu">
+          <li><a href="sscott_cv.pdf">CV</a></li>
+          <li><a href="https://gothamcitymusic.org/">GCMC</a></li>
+          <li><a href="researchings.html">Papers</a></li>
+          <li><a href="posters.html">Posters</a></li>
+          <li><a href="teachings.html">Teaching</a></li>
+          <li><a href="mathings.html">Math!</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="site-main">
+    <div class="info-card">
+      <div class="about-layout">
+        <img class="about-avatar" src="face.jpg" alt="Shane Scott" width="120" height="120" />
+        <div>
+          <h1 class="page-title" style="margin-bottom: 0.4rem;">Shane Scott</h1>
+          <p style="margin: 0 0 0.75rem;">
+            Mathematics Ph.D. from <a href="https://www.math.gatech.edu/">Georgia Institute of Technology</a>.
+          </p>
+          <p style="margin: 0;">
+            <a href="sscott_cv.pdf">Curriculum Vitae (PDF)</a> &middot;
+            <a href="https://github.com/scottsha">GitHub</a> &middot;
+            <a href="https://www.linkedin.com/in/scottsha">LinkedIn</a>
+          </p>
+        </div>
       </div>
     </div>
-    <div class="row">
-      <div class="small-4 columns">
-      </div>
-      <div class="small-8 columns">
-     </div>
-    </div>
-</p>
-
-    <p>
-	<div class="row">
-		<div class="small-2 columns"> &nbsp </div>
-	        <div class="small-2 columns">
-		 <h5>Email:</h5>
-		</div>
-	  <div class="small-8 columns">
-	        <h5>
-		   <script language="JavaScript">
-	              var username = "shane";
-	              var hostname = "scottsha.com";
-	              var linktext = username + "@" + hostname ;
-	              document.write("<a href='" + "mail" + "to:" + username + "@" + hostname + "'>" + linktext + "</a>");
-	           </script>
-	        </h5>
-	  </div>
-	</div>
-
-	<div class="row">
-		<div class="small-2 columns"> &nbsp </div>
-	        <div class="small-2 columns">
-            &nbsp
-		</div>
-	  <div class="small-8 columns">
-	        <h5>
-		<a href="cv.pdf">Curriculum Vitae</a>
-	        </h5>
-	  </div>
-	</div>
-  </p>
-
-
-
-
-  </body>
-
-    <script src="js/vendor/jquery.js"></script>
-    <script src="js/foundation.min.js"></script>
-
-   <script>
-      $(document).foundation();
-    </script>
+  </main>
+  <script src="js/nav.js" defer></script>
+</body>
 </html>

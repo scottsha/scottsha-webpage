@@ -1,41 +1,41 @@
-title,link
-The Accidental Mathematician, https://ilaba.wordpress.com/
-Babylonian Numerals, http://gwydir.demon.co.uk/jo/numbers/babylon/
-Baez This Weeks Find, https://math.ucr.edu/home/baez/TWF.html
-Classic Triangles, http://randomrambleramble.tumblr.com/post/169616527259/linguisticparadox-thisisntmyrealhair
-Conway's Game of Life, http://www.bitstorm.org/gameoflife/
-Marc Culler, http://homepages.math.uic.edu/~culler/software.html
-Keenan Crane, https://www.cs.cmu.edu/~kmcrane/
-Interactive Linear Algebra, https://textbooks.math.gatech.edu/ila/
-Eugenia Cheng, http://eugeniacheng.com/
-Fano Plane,https://blogs.scientificamerican.com/roots-of-unity/a-few-of-my-favorite-spaces-the-fano-plane/
-Fractals from Classic Iterated Function, http://ecademy.agnesscott.edu/~lriddle/ifs/ifs.htm
-The Geometry Center, http://www.geom.uiuc.edu/
-Geometry and the City Lab, https://gatc.cs.columbia.edu/
-Geometry Junkyard, http://www.ics.uci.edu/~eppstein/junkyard/
-Mathematics Geneology Project, https://www.genealogy.math.ndsu.nodak.edu
-Henry Segerman, http://www.segerman.org/index.html
-Hopf Fibration,https://www.youtube.com/watch?v=AKotMPGFJYk
-Hydrogen Orbital Viewer, http://www.falstad.com/qmatom/
-Joseph Teran,https://www.math.ucla.edu/~jteran/
-Justin Lanier,https://justinlanier.org/
-Knot Atlas,https://katlas.org/wiki/Main_Page
-Dan Margalit, https://margalit.droppages.net/
-nLab,https://ncatlab.org/nlab/show/HomePage
-Emmy Noether, https://www.sciencenews.org/article/emmy-noether-theorem-legacy-physics-math
-Numberphile, https://www.youtube.com/user/numberphile
-Online Encyclopedia of Integer Sequences,https://oeis.org/play.html
-P vs NP, https://www.youtube.com/watch?v=YX40hbAHx3s
-Quantum Diaries, http://www.quantumdiaries.org/2010/02/14/lets-draw-feynman-diagams/
-Silvia Sellán, https://www.cs.columbia.edu/~silviasellan/
-Sketches of Topology, http://sketchesoftopology.wordpress.com/
-Slide Rule Meseum,http://www.sliderulemuseum.com/
-Summer Geometry Institute, https://sgi.mit.edu/
-The Prime Project, http://primes.utm.edu/
-The Proof is Trivial, http://www.theproofistrivial.com/
-Teruaki, https://aharalab.sakura.ne.jp/teruaki.html
-Mathematics Student Resources,https://margalit.droppages.net/tsr/index.html
-Topology Students Workshop, https://margalit.droppages.net/tsw24/index.html
-Whitney Music Box, http://whitneymusicbox.org/index.php?var=v1
-Who can name the bigger number?,https://www.scottaaronson.com/writings/bignumbers.html
-Xaos: Fractal Generator, http://matek.hu/xaos/doku.php
+title,link,active
+The Accidental Mathematician,https://ilaba.wordpress.com/,true
+Babylonian Numerals,http://gwydir.demon.co.uk/jo/numbers/babylon/,false
+Baez This Week's Find,https://math.ucr.edu/home/baez/TWF.html,true
+Classic Triangles,https://randomrambleramble.tumblr.com/post/169616527259/linguisticparadox-thisisntmyrealhair,true
+Conway's Game of Life,https://playgameoflife.com/,true
+Marc Culler,http://homepages.math.uic.edu/~culler/software.html,true
+Keenan Crane,https://www.cs.cmu.edu/~kmcrane/,true
+Interactive Linear Algebra,https://textbooks.math.gatech.edu/ila/,true
+Eugenia Cheng,https://eugeniacheng.com/,true
+Fano Plane,https://blogs.scientificamerican.com/roots-of-unity/a-few-of-my-favorite-spaces-the-fano-plane/,true
+Fractals from Classic Iterated Function,http://ecademy.agnesscott.edu/~lriddle/ifs/ifs.htm,false
+The Geometry Center,http://www.geom.uiuc.edu/,true
+Geometry and the City Lab,https://gatc.cs.columbia.edu/,true
+Geometry Junkyard,https://www.ics.uci.edu/~eppstein/junkyard/,true
+Mathematics Genealogy Project,https://www.genealogy.math.ndsu.nodak.edu/,true
+Henry Segerman,https://www.segerman.org/index.html,true
+Hopf Fibration,https://www.youtube.com/watch?v=AKotMPGFJYk,true
+Hydrogen Orbital Viewer,https://www.falstad.com/qmatom/,true
+Joseph Teran,https://www.math.ucla.edu/~jteran/,true
+Justin Lanier,https://justinlanier.org/,true
+Knot Atlas,https://katlas.org/wiki/Main_Page,true
+Dan Margalit,https://margalit.droppages.net/,true
+nLab,https://ncatlab.org/nlab/show/HomePage,true
+Emmy Noether,https://www.sciencenews.org/article/emmy-noether-theorem-legacy-physics-math,true
+Numberphile,https://www.youtube.com/user/numberphile,true
+Online Encyclopedia of Integer Sequences,https://oeis.org/play.html,true
+P vs NP,https://www.youtube.com/watch?v=YX40hbAHx3s,true
+Quantum Diaries,http://www.quantumdiaries.org/2010/02/14/lets-draw-feynman-diagams/,false
+Silvia Sellán,https://www.cs.columbia.edu/~silviasellan/,true
+Sketches of Topology,https://sketchesoftopology.wordpress.com/,true
+Slide Rule Museum,http://www.sliderulemuseum.com/,false
+Summer Geometry Institute,https://sgi.mit.edu/,true
+The Prime Project,https://t5k.org/,true
+The Proof is Trivial,http://www.theproofistrivial.com/,true
+Teruaki,https://aharalab.sakura.ne.jp/teruaki.html,true
+Mathematics Student Resources,https://margalit.droppages.net/tsr/index.html,true
+Topology Students Workshop,https://margalit.droppages.net/tsw24/index.html,true
+Whitney Music Box,https://whitneymusicbox.org/index.php?var=v1,true
+Who can name the bigger number?,https://www.scottaaronson.com/writings/bignumbers.html,true
+Xaos: Fractal Generator,https://xaos-project.github.io/,false

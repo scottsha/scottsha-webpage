@@ -4,39 +4,28 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Math1551</title>
-    <link rel="stylesheet" href="../../css/foundation.css" />
-    <script src="../../js/vendor/modernizr.js"></script>
+    <link rel="stylesheet" href="../../css/foundation.min.css" />
+    <link rel="stylesheet" href="../../css/site.css" />
     <link rel="shortcut icon" href="../../tenta.ico" >
   </head>
 
   <body>
-      <nav class="top-bar" data-topbar>
-      <ul class="title-area">
-        <li class="name">
-          <h1><a href="../../index.html">Shane Scott </a></h1>
-        </li>
-        <li class="toggle-topbar menu-icon"><a href="#"><span>Menu</span></a></li>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="site-brand" href="../../index.html">Shane Scott</a>
+      <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu">
+        Menu
+      </button>
+      <ul class="site-nav-links" id="site-nav-menu">
+        <li><a href="../../sscott_cv.pdf">CV</a></li>
+        <li><a href="https://gothamcitymusic.org/">GCMC</a></li>
+        <li><a href="../../researchings.html">Papers</a></li>
+        <li><a href="../../posters.html">Posters</a></li>
+        <li><a href="../../teachings.html" aria-current="page">Teaching</a></li>
+        <li><a href="../../mathings.html">Math!</a></li>
       </ul>
-
-      <section class="top-bar-section">
-        <!-- Left Nav Section -->
-        <ul class="left">
-          <li><a href="../../index.html">Contact</a></li>
-        </ul>
-        <ul class="left">
-          <li><a href="../../researchings.html">Research</a></li>
-        </ul>
-        <ul class="left">
-          <li><a href="../../teachings.html">Teaching</a></li>
-        </ul>
-        <ul class="left">
-          <li><a href="../../mathings.html">Math!</a></li>
-        </ul>
-        <ul class="left">
-          <li><a href="math1551.html">MATH1551</a></li>
-        </ul>
-      </section>
     </nav>
+  </header>
 
 <p>
 <center>
@@ -1346,12 +1335,6 @@
         <p>&nbsp</p>
     </div>
 
+    <script src="../../js/nav.js" defer></script>
   </body>
-
-    <script src="js/vendor/jquery.js"></script>
-    <script src="js/foundation.min.js"></script>
-
-   <script>
-      $(document).foundation();
-    </script>
 </html>
