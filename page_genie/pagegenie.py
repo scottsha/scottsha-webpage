@@ -183,7 +183,7 @@ def render_tile_media(icon: str, alt_text: str, eager: bool) -> str:
 
 def build_index(tome: list[dict[str, str]]) -> str:
     cards = []
-    visible = [row for row in tome if row.get("type") != "poster_n"]
+    visible = [row for row in tome if row.get("type") not in ("poster_n", "paper_n")]
     for idx, row in enumerate(visible):
         title = row["title"]
         link = row["link"]
@@ -209,7 +209,7 @@ def build_index(tome: list[dict[str, str]]) -> str:
 
 
 def build_papers(tome: list[dict[str, str]]) -> str:
-    papers = [row for row in tome if row.get("type") == "paper"]
+    papers = [row for row in tome if row.get("type") in ("paper", "paper_n")]
     items = []
     for row in papers:
         title = row["title"]
