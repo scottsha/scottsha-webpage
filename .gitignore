@@ -29,3 +29,7 @@ __pycache__/
 *.snm
 *.synctex.gz
 *.toc
+
+# Synced from vendor/yellowpincenez/scripts/ by deploy.sh
+public_html/scripts/yellow_monocle.js
+public_html/scripts/yellow_gui.js

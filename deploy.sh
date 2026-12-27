@@ -30,6 +30,15 @@ for arg in "$@"; do
   esac
 done
 
+YELLOW_SRC="${REPO_ROOT}/vendor/yellowpincenez/scripts"
+if [[ ! -f "${YELLOW_SRC}/yellow_monocle.js" || ! -f "${YELLOW_SRC}/yellow_gui.js" ]]; then
+  echo "==> Initializing vendor/yellowpincenez submodule"
+  git -C "${REPO_ROOT}" submodule update --init vendor/yellowpincenez
+fi
+
+echo "==> Syncing Yellow Pince-nez scripts from vendor/yellowpincenez"
+cp "${YELLOW_SRC}/yellow_monocle.js" "${YELLOW_SRC}/yellow_gui.js" "${REPO_ROOT}/public_html/scripts/"
+
 echo "==> Regenerating static pages via page_genie/pagegenie.py"
 python3 "${REPO_ROOT}/page_genie/pagegenie.py"
 

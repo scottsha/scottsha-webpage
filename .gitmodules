@@ -1,0 +1,3 @@
+[submodule "vendor/yellowpincenez"]
+	path = vendor/yellowpincenez
+	url = https://github.com/scottsha/yellowpincenez.git
