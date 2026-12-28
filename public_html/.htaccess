@@ -14,12 +14,13 @@ ErrorDocument 404 /404.shtml
     RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 
-# Security headers
+# Security & discovery headers
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
     Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    Header always append Link '</llms.txt>; rel="alternate"; type="text/markdown"'
 </IfModule>
 
 # Compression

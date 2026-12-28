@@ -1,0 +1,68 @@
+# Shane Scott
+
+> Personal website of Shane Scott — mathematician (Ph.D., Georgia Tech) and computational geometry software engineer.
+
+## Key Pages
+- [Home](https://scottsha.com/): Minimalist index of engineering roles, projects, research, and lectures.
+- [Curriculum Vitae (PDF)](https://scottsha.com/sscott_cv.pdf): Full CV.
+- [Papers](https://scottsha.com/researchings.html): Published papers and Ph.D. dissertation.
+- [Posters](https://scottsha.com/posters.html): Research and conference posters.
+- [Teaching](https://scottsha.com/teachings.html): Georgia Tech course archives and student math resources.
+- [Math!](https://scottsha.com/mathings.html): Curated collection of mathematics sites and visualizations.
+- [Yellow Pince-nez](https://scottsha.com/yellow_gui.html): Interactive puzzle game and solver.
+
+## External Profiles
+- [GitHub](https://github.com/scottsha)
+- [LinkedIn](https://www.linkedin.com/in/scottsha)
+- [Gotham City Music Collective](https://gothamcitymusic.org/)
+
+## Featured Work & Projects
+- [Gotham City Music Collective](https://gothamcitymusic.org/): A community music organization
+- [PhysicsX](https://www.physicsx.ai/): AI-native engineering and simulation
+- [Braid](https://braid.tech/): Automating Engineering Design
+- [Ultimaker](https://ultimaker.com/): 3D printing software and hardware
+- [Makerbot](https://www.makerbot.com/): Desktop 3D printing
+- [The Yellow Pince-nez](https://scottsha.com/yellow_gui.html): A simple puzzle game and solver generalizing the Yellow Monocle.
+- [Thangs](https://www.thangs.com/): Geometry search engine
+- [Physna](https://www.physna.com/): Geometry search engine
+- [Czinger](https://www.czinger.com/): 3D printed car
+- [Divergent 3D](https://www.divergent3d.com/): 3D printing manufacturing
+- [Lectures in Combinatorics](https://scottsha.com/teach/3012spring18/math3012.html): Lectures in Combinatorics
+- [Defense: Combinatorial Models for Surface and Free Group Symmetries](https://scottsha.com/pres_n_post/thesisdefense.svg): Combinatorial Models for Free and Surface Groups
+- [Thesis: Combinatorial Models for Surface and Free Group Symmetries](https://smartech.gatech.edu/handle/1853/60722): Combinatorial Models for Surface and Free Group Symmetries
+- [Poster: Tubular Parametrization](https://scottsha.com/pres_n_post/llnltp.svg): Tubular Parametrization for Vascular Geometry
+- [Paper: Tubular Parametrization](https://scottsha.com/pres_n_post/llnl_nsf.pdf): Tubular Parametrization for Vascular Geometry
+- [Minimal Graph Embeddings](https://github.com/scottsha/surf-embed): Processing graphic for minimal energy graph embeddings
+- [Lecture: Moduli Space of Curves](https://scottsha.com/pres_n_post/modulispace.svg): Lecture on the Moduli space of Algebraic Curves
+- [Lecture: Sozi for Topology Students](https://scottsha.com/inkscape_and_sozi_sozi/inkscape_and_sozi.svg): Features for avoiding Beamer
+- [Paper: N-loop Knot Invariant](https://arxiv.org/pdf/1503.02554v2.pdf): Invariants in three manifolds
+- [Lecture: HIV In-Host Out-Host Interaction Models](https://scottsha.com/pres_n_post/hiv_host_interaction.pdf): HIV In-Host Out-Host Interaction Models
+- [Lecture: Wavelets for Sound Compression](https://scottsha.com/pres_n_post/wavelet_audio_signal_compression/Presentation.pdf): Wavelets for sound compression
+- [Paper: Ternary Pattern Avoidance](https://link.springer.com/chapter/10.1007/978-3-642-35926-2_23): Pattern avoidance in partial words
+- [Paper: Binary Pattern Avoidance](https://www.sciencedirect.com/science/article/pii/S1570866713000440): Pattern avoidance in partial words
+- [Lecture: Pattern Avoidance in Partial Words](https://scottsha.com/pres_n_post/pattern_avoidance_in_partial_words.pdf): Pattern avoidance in partial words
+- [Paper: Delay Control in Attosecond Pump-Probe Experiments](https://www.osapublishing.org/oe/abstract.cfm?uri=oe-17-24-21459): Attosecond optics
+- [Lecture: Fourier and Image Processing](https://scottsha.com/pres_n_post/digital_image_processing.pdf): Image Processing
+
+## Publications
+- [Thesis: Combinatorial Models for Surface and Free Group Symmetries](https://smartech.gatech.edu/handle/1853/60722): Combinatorial models for surface and free group symmetries. PhD diss., Georgia Institute of Technology, 2018, hdl.handle.net/1853/60722.
+- [Data Management Challenges for Internet-Scale 3D Search Engines](https://arxiv.org/pdf/2209.03913): Data Management Challenges for Internet-scale 3D Search Engines. Williams, Scott, Wedig, Hindanov, Roedig. Arxiv (2022)
+- [Paper: N-loop Knot Invariant](https://arxiv.org/pdf/1503.02554v2.pdf): Exact computation of the n-loop invariants of knots. Experimental Mathematics. 25. 2 (2016). Garoufalidis, Sabo, and Scott.
+- [Paper: Ternary Pattern Avoidance](https://link.springer.com/chapter/10.1007/978-3-642-35926-2_23): Computing the partial word avoidability indices of ternary patterns. Combinatorial Algorithms. IWOCA (2012). Lecture Notes in Computer Science, vol 7643. Springer, Berlin, Heidelberg. Blanchet-Sadri, Lohr, and Scott.
+- [Paper: Binary Pattern Avoidance](https://www.sciencedirect.com/science/article/pii/S1570866713000440): Computing the partial word avoidability indices of binary patterns. Journal of Discrete Mathematics 23 (2013). Blanchet-Sadri, Lohr, and Scott.
+- [Paper: Delay Control in Attosecond Pump-Probe Experiments](https://www.osapublishing.org/oe/abstract.cfm?uri=oe-17-24-21459): Delay control in attosecond pump-probe experiments. Optical Express 17.24 (2009). Chini, Mashiko, Wang, Chen, Yun, Scott, Gilbertson, and Chang.
+
+## Posters
+- [Poster: Tubular Parametrization](https://scottsha.com/pres_n_post/llnltp.svg)
+- [No Boundaries](https://scottsha.com/pres_n_post/noboundaries.svg)
+- [HMSC 2017](https://scottsha.com/pres_n_post/hmsc2017.svg)
+- [Queen of the Sciences](https://scottsha.com/pres_n_post/queen_of_the_sciences.svg)
+- [HMSC 2015](https://scottsha.com/pres_n_post/hmsc2015.svg)
+
+## Course Archives
+- [Spring 2018 — Math 3012: Applied Combinatorics](https://scottsha.com/teach/3012spring18/math3012.html)
+- [Fall 2017 — Math 1551: Differential Calculus](https://scottsha.com/teach/1551fall17/math1551.html)
+- [Spring 2017 — Math 2552: Differential Equations](https://scottsha.com/teach/2552spring17/math2552.html)
+- [Summer 2016 — Math 1711: Finite Math](https://scottsha.com/teach/1711sum16/math1711.html)
+- [Fall 2015 — Math 1551: Differential Calculus](https://scottsha.com/teach/1551fall15/math1551.html)
+- [Summer 2015 — Math 3012: Applied Combinatorics](https://scottsha.com/teach/3012sum15/math3012.html)

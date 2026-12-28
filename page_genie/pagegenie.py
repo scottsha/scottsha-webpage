@@ -115,11 +115,13 @@ def render_page(
     body_html: str,
     active_href: str = "",
     canonical_path: str = "/",
+    extra_head: str = "",
     extra_scripts: str = "",
     prefix: str = "",
 ) -> str:
     canonical_url = f"{SITE_URL}{canonical_path}"
     nav_html = render_nav(active_href=active_href, prefix=prefix)
+    head_block = f"\n{extra_head}" if extra_head else ""
     scripts_block = f"\n{extra_scripts}" if extra_scripts else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -134,7 +136,7 @@ def render_page(
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{esc(canonical_url)}" />
   <link rel="icon" href="{esc(prefix)}tenta.ico" />
-  <link rel="stylesheet" href="{esc(prefix)}css/site.css" />
+  <link rel="stylesheet" href="{esc(prefix)}css/site.css" />{head_block}
 </head>
 <body class="site-body">
 {nav_html}
@@ -181,6 +183,90 @@ def render_tile_media(icon: str, alt_text: str, eager: bool) -> str:
     )
 
 
+def abs_url(href: str) -> str:
+    if href.startswith("http://") or href.startswith("https://"):
+        return href
+    return f"{SITE_URL}/{href.lstrip('/')}"
+
+
+def build_json_ld(tome: list[dict[str, str]]) -> str:
+    visible = [row for row in tome if row.get("type") not in ("poster_n", "paper_n")]
+    papers = [row for row in tome if row.get("type") in ("paper", "paper_n")]
+
+    graph = [
+        {
+            "@type": "Person",
+            "@id": f"{SITE_URL}/#person",
+            "name": "Shane Scott",
+            "url": f"{SITE_URL}/",
+            "description": "Mathematician and computational geometry software engineer (Ph.D. in Mathematics, Georgia Tech).",
+            "sameAs": [
+                "https://github.com/scottsha",
+                "https://www.linkedin.com/in/scottsha",
+                "https://gothamcitymusic.org/",
+            ],
+            "alumniOf": [
+                {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Georgia Institute of Technology",
+                    "url": "https://www.gatech.edu/",
+                },
+                {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Kansas State University",
+                    "url": "https://www.k-state.edu/",
+                },
+            ],
+            "knowsAbout": [
+                "Computational Geometry",
+                "Algorithm Design",
+                "Engineering Design Automation",
+                "Surface Topology",
+                "Mathematics",
+                "C++",
+                "Python",
+            ],
+        },
+        {
+            "@type": "WebSite",
+            "@id": f"{SITE_URL}/#website",
+            "name": "Shane Scott",
+            "url": f"{SITE_URL}/",
+            "description": "Projects, engineering work, mathematics research, lectures, and interactive tools by Shane Scott.",
+            "author": {"@id": f"{SITE_URL}/#person"},
+        },
+        {
+            "@type": "ItemList",
+            "@id": f"{SITE_URL}/#projects",
+            "name": "Selected Projects, Roles, Research, and Lectures",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": idx + 1,
+                    "name": row["title"],
+                    "url": abs_url(row["link"]),
+                }
+                for idx, row in enumerate(visible)
+            ],
+        },
+    ]
+
+    for row in papers:
+        article = {
+            "@type": "ScholarlyArticle",
+            "name": row["title"],
+            "url": abs_url(row["link"]),
+            "author": {"@id": f"{SITE_URL}/#person"},
+        }
+        if row.get("reference"):
+            article["description"] = row["reference"]
+        graph.append(article)
+
+    payload = {"@context": "https://schema.org", "@graph": graph}
+    serialized = json.dumps(payload, indent=2, ensure_ascii=False).replace("</", "<\\/")
+    return f'  <script type="application/ld+json">\n{serialized}\n  </script>'
+
+
 def build_index(tome: list[dict[str, str]]) -> str:
     cards = []
     visible = [row for row in tome if row.get("type") not in ("poster_n", "paper_n")]
@@ -198,13 +284,19 @@ def build_index(tome: list[dict[str, str]]) -> str:
         <span class="tile-label">{esc(title)}</span>
       </a>"""
         )
-    body = "    <div class=\"tile-grid\">\n" + "\n".join(cards) + "\n    </div>"
+    body = (
+        '    <h1 class="sr-only">Shane Scott</h1>\n'
+        '    <div class="tile-grid">\n'
+        + "\n".join(cards)
+        + "\n    </div>"
+    )
     return render_page(
         title="Shane Scott",
         description="Projects, engineering work, mathematics research, lectures, and interactive tools by Shane Scott.",
         body_html=body,
         active_href="index.html",
         canonical_path="/",
+        extra_head=build_json_ld(tome),
     )
 
 
@@ -438,6 +530,54 @@ def build_sitemap() -> str:
     )
 
 
+def build_llms_txt(tome: list[dict[str, str]]) -> str:
+    visible = [row for row in tome if row.get("type") not in ("poster_n", "paper_n")]
+    papers = [row for row in tome if row.get("type") in ("paper", "paper_n")]
+    posters = [row for row in tome if row.get("type") in ("poster", "poster_n")]
+
+    lines = [
+        "# Shane Scott",
+        "",
+        "> Personal website of Shane Scott — mathematician (Ph.D., Georgia Tech) and computational geometry software engineer.",
+        "",
+        "## Key Pages",
+        f"- [Home]({SITE_URL}/): Minimalist index of engineering roles, projects, research, and lectures.",
+        f"- [Curriculum Vitae (PDF)]({SITE_URL}/sscott_cv.pdf): Full CV.",
+        f"- [Papers]({SITE_URL}/researchings.html): Published papers and Ph.D. dissertation.",
+        f"- [Posters]({SITE_URL}/posters.html): Research and conference posters.",
+        f"- [Teaching]({SITE_URL}/teachings.html): Georgia Tech course archives and student math resources.",
+        f"- [Math!]({SITE_URL}/mathings.html): Curated collection of mathematics sites and visualizations.",
+        f"- [Yellow Pince-nez]({SITE_URL}/yellow_gui.html): Interactive puzzle game and solver.",
+        "",
+        "## External Profiles",
+        "- [GitHub](https://github.com/scottsha)",
+        "- [LinkedIn](https://www.linkedin.com/in/scottsha)",
+        "- [Gotham City Music Collective](https://gothamcitymusic.org/)",
+        "",
+        "## Featured Work & Projects",
+    ]
+    for row in visible:
+        desc = f": {row['description']}" if row.get("description") else ""
+        lines.append(f"- [{row['title']}]({abs_url(row['link'])}){desc}")
+
+    lines.extend(["", "## Publications"])
+    for row in papers:
+        ref = f": {row['reference']}" if row.get("reference") else ""
+        lines.append(f"- [{row['title']}]({abs_url(row['link'])}){ref}")
+
+    lines.extend(["", "## Posters"])
+    for row in posters:
+        title = row.get("title") or Path(row["link"]).stem.replace("_", " ").title()
+        lines.append(f"- [{title}]({abs_url(row['link'])})")
+
+    lines.extend(["", "## Course Archives"])
+    for term, name, href in PAST_CLASSES:
+        if href:
+            lines.append(f"- [{term} — {name}]({abs_url(href)})")
+
+    return "\n".join(lines) + "\n"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate static pages for scottsha.com")
     parser.add_argument(
@@ -465,6 +605,7 @@ def main() -> None:
         PUBLIC_DIR / "about.html": build_about(),
         PUBLIC_DIR / "404.shtml": build_404(),
         PUBLIC_DIR / "sitemap.xml": build_sitemap(),
+        PUBLIC_DIR / "llms.txt": build_llms_txt(tome),
     }
 
     for path, content in outputs.items():
